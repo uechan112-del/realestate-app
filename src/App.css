@@ -1,0 +1,234 @@
+/* ログイン・会員登録画面 */
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100svh;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.auth-form {
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.auth-form h1 {
+  font-size: 28px;
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.auth-form label {
+  font-size: 14px;
+  color: var(--text-h);
+  margin-top: 8px;
+}
+
+.auth-form input {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.auth-form button {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-switch {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.error-message {
+  color: #d92d20;
+  font-size: 14px;
+}
+
+.success-message {
+  color: #12a150;
+  font-size: 14px;
+}
+
+/* 物件一覧画面 */
+.properties-page {
+  width: 100%;
+  max-width: 1126px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  box-sizing: border-box;
+}
+
+.properties-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.properties-header h1 {
+  font-size: 32px;
+  margin: 0;
+  text-align: left;
+}
+
+.user-email {
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.properties-header button {
+  padding: 10px 20px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-h);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.property-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.property-card {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: var(--shadow);
+}
+
+.property-card h2 {
+  text-align: left;
+}
+
+.property-rent,
+.property-area,
+.property-layout {
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+.property-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.property-card-actions button {
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-h);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.property-card-actions button.danger {
+  border-color: #d92d20;
+  color: #d92d20;
+}
+
+.loading,
+.loading-text,
+.empty-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100svh;
+}
+
+.loading-text,
+.empty-text {
+  min-height: 0;
+  padding: 24px 0;
+  font-size: 15px;
+}
+
+/* 物件登録・編集フォーム */
+.property-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 420px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+.property-form h2 {
+  text-align: left;
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.property-form label {
+  font-size: 14px;
+  color: var(--text-h);
+  margin-top: 8px;
+}
+
+.property-form input {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.property-form-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.property-form-actions button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.property-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.property-form-actions button.secondary {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-h);
+}
